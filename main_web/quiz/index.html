@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz - Code Playground</title>
+  <link rel="icon" type="image/x-icon" href="../../assets/favicon-196.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #4ae1ff, #941b8a);
+      min-height: 100vh;
+    }
+
+    h1.text-center {
+      font-family: monospace;
+      color: white;
+      margin-top: 20px;
+    }
+
+    .card {
+      border: 2px solid #ccc;
+      background-color: white;
+    }
+
+    .card-img-top {
+      height: 150px;
+      width: 250px;
+      margin: auto;
+      object-fit: contain;
+      padding: 10px;
+    }
+
+    .modal-body iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="text-center" style="font-family: 'Segoe UI', sans-serif; color: black; font-weight: bold;">
+  Quiz from Code Playground
+</h1>
+
+  <div class="container my-5">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <!-- Quiz Cards -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="../../assets/web.jpg" class="card-img-top" alt="Web" />
+          <div class="card-body text-center">
+            <h5 class="card-title">Web</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#webQuiz">Take Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="../../assets/Python Logo.png" class="card-img-top" alt="Python" />
+          <div class="card-body text-center">
+            <h5 class="card-title">Python</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#pythonQuiz">Take Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="../../assets/C++.png" class="card-img-top" alt="C++" />
+          <div class="card-body text-center">
+            <h5 class="card-title">C++</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cppQuiz">Take Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="../../assets/node-js.png" class="card-img-top" alt="Node.js" />
+          <div class="card-body text-center">
+            <h5 class="card-title">Node.js</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#nodeQuiz">Take Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="../../assets/php.png" class="card-img-top" alt="PHP" />
+          <div class="card-body text-center">
+            <h5 class="card-title">PHP</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#phpQuiz">Take Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="../../assets/c.png" class="card-img-top" alt="C" />
+          <div class="card-body text-center">
+            <h5 class="card-title">C</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cQuiz">Take Quiz</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz Modals -->
+  <div class="modal fade" id="webQuiz" tabindex="-1" aria-labelledby="webQuizLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Web Quiz</h5></div>
+        <div class="modal-body"><iframe src="quizes/html_quiz.html"></iframe></div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="pythonQuiz" tabindex="-1" aria-labelledby="pythonQuizLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Python Quiz</h5></div>
+        <div class="modal-body"><iframe src="quizes/python_quiz.html"></iframe></div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="cppQuiz" tabindex="-1" aria-labelledby="cppQuizLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">C++ Quiz</h5></div>
+        <div class="modal-body"><iframe src="quizes/cpp_quiz.html"></iframe></div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="nodeQuiz" tabindex="-1" aria-labelledby="nodeQuizLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Node.js Quiz</h5></div>
+        <div class="modal-body"><iframe src="quizes/node_js_quiz.html"></iframe></div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="phpQuiz" tabindex="-1" aria-labelledby="phpQuizLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">PHP Quiz</h5></div>
+        <div class="modal-body"><iframe src="quizes/php_quiz.html"></iframe></div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="cQuiz" tabindex="-1" aria-labelledby="cQuizLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">C Quiz</h5></div>
+        <div class="modal-body"><iframe src="quizes/c_quiz.html"></iframe></div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS (no jQuery needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
