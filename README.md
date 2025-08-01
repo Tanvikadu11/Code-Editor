@@ -4,28 +4,23 @@ A simple, responsive, and feature-rich **Online Code Editor** that allows users 
 
 ## 🔧 Features
 
-- 💻 Live Preview of HTML, CSS, and JS
-- 🧠 Syntax Highlighting
-- 📁 Save and Load Projects (if database connected)
-- 🔐 User Authentication (Sign Up / Login)
-- 🗂️ Project Dashboard
-- 🎨 Responsive Design using Bootstrap
-- 🌐 Built with HTML, CSS, JavaScript (Vanilla or React, based on your version)
+Live Preview of HTML, CSS, and JS
+Syntax Highlighting
+Save and Load Projects (if database connected)
+User Authentication (Sign Up / Login)
+Project Dashboard
+Responsive Design using Bootstrap
+Built with HTML, CSS, JavaScript (Vanilla or React, based on your version)
 
-## 🏗️ Tech Stack
+ Tech Stack
 
 <sub>*(Edit this based on your version — plain HTML/JS or with frameworks)*</sub>
 
 - Frontend: HTML5, CSS3, JavaScript (Vanilla or React)
-- Backend: Node.js / Spring Boot (if applicable)
+- Backend: php
 - Database: MySQL
 - Libraries: Bootstrap 5, Google Fonts
 
-## 📸 Screenshots
-
-| Code Editor | Project Dashboard |
-|-------------|-------------------|
-| ![Editor Screenshot](screenshots/editor.png) | ![Dashboard Screenshot](screenshots/dashboard.png) |
 
 ## 🚀 Getting Started
 
